@@ -1,0 +1,110 @@
+name: Install
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  registry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check registry.json is up to date
+        run: |
+          node scripts/build-registry.mjs
+          git diff --exit-code registry.json
+
+  install:
+    needs: registry
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - kit: php-react
+            backend: php
+            flag: --react
+          - kit: php-vue
+            backend: php
+            flag: --vue
+          - kit: php-svelte
+            backend: php
+            flag: --svelte
+          - kit: rust-react
+            backend: rust
+            flag: --rust
+          - kit: go-react
+            backend: go
+            flag: --go
+    name: ${{ matrix.kit }}
+    env:
+      APP: ${{ github.workspace }}/../my-app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - if: matrix.backend == 'php'
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.4"
+          tools: composer, laravel/installer
+      - if: matrix.backend == 'rust'
+        uses: dtolnay/rust-toolchain@stable
+      - if: matrix.backend == 'go'
+        uses: actions/setup-go@v5
+        with:
+          go-version: stable
+      - if: matrix.backend != 'php'
+        name: Install the Laravel CLI
+        run: |
+          curl -fsSL https://laravel.com/install.sh | sh
+          echo "$HOME/.laravel/bin" >> "$GITHUB_PATH"
+
+      - name: laravel new
+        working-directory: ${{ github.workspace }}/..
+        run: |
+          if [ "${{ matrix.backend }}" = php ]; then
+            laravel new my-app ${{ matrix.flag }} --database=sqlite --pest --npm --no-boost --no-interaction
+          else
+            laravel new my-app ${{ matrix.flag }} < /dev/null
+          fi
+
+      - name: Serve the registry from this commit
+        run: |
+          npx --yes shadcn@latest build
+          nohup python3 -m http.server 8787 --bind 127.0.0.1 --directory public > /dev/null 2>&1 &
+          sleep 1
+          curl -fsS "http://127.0.0.1:8787/r/${{ matrix.kit }}.json" > /dev/null
+
+      - name: npx shadcn add
+        working-directory: ${{ env.APP }}
+        run: npx --yes shadcn@latest add "http://127.0.0.1:8787/r/${{ matrix.kit }}.json" --overwrite --yes
+
+      - name: Check the installed files
+        run: node scripts/check-install.mjs ${{ matrix.kit }} "$APP"
+
+      - name: Build, type check and lint
+        working-directory: ${{ env.APP }}
+        run: |
+          npm install
+          npm run build
+          npm run types:check
+          npm run check
+
+      - if: matrix.backend == 'php'
+        name: Test
+        working-directory: ${{ env.APP }}
+        run: php artisan test

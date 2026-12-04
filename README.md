@@ -1,0 +1,54 @@
+<p align="center">
+  <img src=".github/assets/laravel.svg" alt="Laravel" height="44" align="middle">
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/ui-sdk-dark.svg">
+    <img src=".github/assets/ui-sdk-light.svg" alt="UI SDK" height="30" align="middle">
+  </picture>
+</p>
+
+# Laravel Starter Kits + UI SDK
+
+Laravel's starter kits, with their component layer built on UI SDK.
+
+| Folder | Backend | Frontend |
+| --- | --- | --- |
+| `php-react/` | Laravel PHP | React |
+| `php-vue/` | Laravel PHP | Vue |
+| `php-svelte/` | Laravel PHP | Svelte |
+| `rust-react/` | Laravel Rust | React |
+| `go-react/` | Laravel Go | React |
+
+## Laravel PHP
+
+Create an app with Laravel's own starter kit, then replace its interface with the UI SDK one:
+
+```sh
+laravel new my-app --react
+cd my-app
+npx shadcn add shadcn/laravel-starter-kits/php-react
+```
+
+Use `--vue` with `php-vue`, or `--svelte` with `php-svelte`, for the other kits.
+
+## Laravel Rust
+
+Create an app with Laravel's Rust template, then add the UI SDK components and theme:
+
+```sh
+laravel new my-app --rust
+cd my-app
+npx shadcn add shadcn/laravel-starter-kits/rust-react
+```
+
+The template ships without login or settings pages, so the kit adds only the components under `resources/js/components/ui` and the theme in `resources/css/app.css`.
+
+## Laravel Go
+
+Create an app with Laravel's Go template, then add the UI SDK components and theme:
+
+```sh
+laravel new my-app --go
+cd my-app
+npx shadcn add shadcn/laravel-starter-kits/go-react
+```

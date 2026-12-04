@@ -1,0 +1,1453 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "laravel-starter-kits",
+  "homepage": "https://github.com/shadcn/laravel-starter-kits",
+  "items": [
+    {
+      "name": "php-react",
+      "type": "registry:item",
+      "title": "Laravel React Starter Kit",
+      "description": "Builds the interface of the Laravel React Starter Kit on UI SDK.",
+      "dependencies": [
+        "@ui-sdk/core@^0.1.0-beta.24",
+        "@ui-sdk/react@^0.1.0-beta.24",
+        "cn@^0.5.2"
+      ],
+      "devDependencies": [
+        "shadcn@^4.24.0"
+      ],
+      "files": [
+        {
+          "path": "php-react/resources/css/app.css",
+          "type": "registry:file",
+          "target": "~/resources/css/app.css"
+        },
+        {
+          "path": "php-react/resources/js/app.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/app.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/app-header.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/app-header.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/app-sidebar.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/app-sidebar.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/breadcrumbs.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/breadcrumbs.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/delete-user.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/delete-user.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/nav-footer.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/nav-footer.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/nav-main.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/nav-main.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/nav-user.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/nav-user.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/passkey-item.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/passkey-item.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/password-input.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/password-input.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/two-factor-setup-modal.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/two-factor-setup-modal.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/ui/avatar.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/avatar.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/ui/badge.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/badge.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/ui/breadcrumb.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/breadcrumb.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/ui/button.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/button.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/ui/checkbox.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/checkbox.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/ui/collapsible.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/collapsible.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/ui/dialog.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dialog.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/ui/dropdown-menu.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/ui/input-otp.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/input-otp.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/ui/input.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/input.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/ui/label.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/label.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/ui/navigation-menu.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/navigation-menu.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/ui/select.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/ui/separator.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/separator.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/ui/sheet.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sheet.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/ui/sidebar.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sidebar.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/ui/sonner.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sonner.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/ui/toggle-group.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/toggle-group.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/ui/toggle.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/toggle.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/ui/tooltip.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/tooltip.tsx"
+        },
+        {
+          "path": "php-react/resources/js/components/user-menu-content.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/user-menu-content.tsx"
+        },
+        {
+          "path": "php-react/resources/js/hooks/use-flash-toast.ts",
+          "type": "registry:file",
+          "target": "~/resources/js/hooks/use-flash-toast.ts"
+        },
+        {
+          "path": "php-react/resources/js/layouts/settings/layout.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/layouts/settings/layout.tsx"
+        },
+        {
+          "path": "php-react/resources/js/lib/utils.ts",
+          "type": "registry:file",
+          "target": "~/resources/js/lib/utils.ts"
+        },
+        {
+          "path": "php-react/resources/js/pages/auth/confirm-password.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/pages/auth/confirm-password.tsx"
+        },
+        {
+          "path": "php-react/resources/js/pages/auth/forgot-password.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/pages/auth/forgot-password.tsx"
+        },
+        {
+          "path": "php-react/resources/js/pages/auth/two-factor-challenge.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/pages/auth/two-factor-challenge.tsx"
+        },
+        {
+          "path": "php-react/resources/js/pages/auth/verify-email.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/pages/auth/verify-email.tsx"
+        },
+        {
+          "path": "php-react/resources/js/pages/settings/profile.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/pages/settings/profile.tsx"
+        },
+        {
+          "path": "php-react/resources/js/pages/settings/security.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/pages/settings/security.tsx"
+        }
+      ]
+    },
+    {
+      "name": "php-vue",
+      "type": "registry:item",
+      "title": "Laravel Vue Starter Kit",
+      "description": "Builds the interface of the Laravel Vue Starter Kit on UI SDK.",
+      "dependencies": [
+        "@ui-sdk/core@^0.1.0-beta.24",
+        "@ui-sdk/vue@^0.1.0-beta.24",
+        "cn@^0.5.2"
+      ],
+      "devDependencies": [
+        "shadcn@^4.24.0"
+      ],
+      "files": [
+        {
+          "path": "php-vue/resources/css/app.css",
+          "type": "registry:file",
+          "target": "~/resources/css/app.css"
+        },
+        {
+          "path": "php-vue/resources/js/components/AppHeader.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/AppHeader.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/AppSidebar.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/AppSidebar.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/Breadcrumbs.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/Breadcrumbs.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/DeleteUser.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/DeleteUser.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/NavFooter.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/NavFooter.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/NavMain.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/NavMain.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/NavUser.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/NavUser.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/PasskeyItem.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/PasskeyItem.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/UserMenuContent.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/UserMenuContent.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/avatar/Avatar.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/avatar/Avatar.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/avatar/AvatarFallback.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/avatar/AvatarFallback.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/avatar/AvatarImage.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/avatar/AvatarImage.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/badge/Badge.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/badge/Badge.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/breadcrumb/BreadcrumbLink.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/breadcrumb/BreadcrumbLink.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/button/Button.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/button/Button.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/checkbox/Checkbox.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/checkbox/Checkbox.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/collapsible/Collapsible.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/collapsible/Collapsible.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/collapsible/CollapsibleContent.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/collapsible/CollapsibleContent.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/collapsible/CollapsibleTrigger.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/collapsible/CollapsibleTrigger.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dialog/Dialog.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dialog/Dialog.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dialog/DialogClose.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dialog/DialogClose.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dialog/DialogContent.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dialog/DialogContent.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dialog/DialogDescription.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dialog/DialogDescription.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dialog/DialogFooter.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dialog/DialogFooter.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dialog/DialogOverlay.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dialog/DialogOverlay.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dialog/DialogScrollContent.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dialog/DialogScrollContent.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dialog/DialogTitle.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dialog/DialogTitle.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dialog/DialogTrigger.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dialog/DialogTrigger.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dropdown-menu/DropdownMenu.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu/DropdownMenu.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dropdown-menu/DropdownMenuCheckboxItem.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu/DropdownMenuCheckboxItem.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dropdown-menu/DropdownMenuContent.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu/DropdownMenuContent.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dropdown-menu/DropdownMenuGroup.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu/DropdownMenuGroup.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dropdown-menu/DropdownMenuItem.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu/DropdownMenuItem.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dropdown-menu/DropdownMenuLabel.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu/DropdownMenuLabel.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dropdown-menu/DropdownMenuRadioGroup.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu/DropdownMenuRadioGroup.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dropdown-menu/DropdownMenuRadioItem.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu/DropdownMenuRadioItem.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dropdown-menu/DropdownMenuSeparator.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu/DropdownMenuSeparator.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dropdown-menu/DropdownMenuSub.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu/DropdownMenuSub.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dropdown-menu/DropdownMenuSubContent.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu/DropdownMenuSubContent.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dropdown-menu/DropdownMenuSubTrigger.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu/DropdownMenuSubTrigger.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dropdown-menu/DropdownMenuTrigger.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu/DropdownMenuTrigger.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/dropdown-menu/index.ts",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu/index.ts"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/input-otp/InputOTP.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/input-otp/InputOTP.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/input-otp/InputOTPGroup.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/input-otp/InputOTPGroup.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/input-otp/InputOTPSeparator.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/input-otp/InputOTPSeparator.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/input-otp/InputOTPSlot.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/input-otp/InputOTPSlot.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/input/Input.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/input/Input.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/label/Label.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/label/Label.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/navigation-menu/NavigationMenu.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/navigation-menu/NavigationMenu.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/navigation-menu/NavigationMenuContent.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/navigation-menu/NavigationMenuContent.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/navigation-menu/NavigationMenuIndicator.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/navigation-menu/NavigationMenuIndicator.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/navigation-menu/NavigationMenuItem.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/navigation-menu/NavigationMenuItem.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/navigation-menu/NavigationMenuLink.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/navigation-menu/NavigationMenuLink.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/navigation-menu/NavigationMenuList.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/navigation-menu/NavigationMenuList.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/navigation-menu/NavigationMenuTrigger.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/navigation-menu/NavigationMenuTrigger.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/navigation-menu/NavigationMenuViewport.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/navigation-menu/NavigationMenuViewport.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/navigation-menu/index.ts",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/navigation-menu/index.ts"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/select/Select.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/Select.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/select/SelectContent.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/SelectContent.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/select/SelectGroup.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/SelectGroup.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/select/SelectItem.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/SelectItem.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/select/SelectItemText.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/SelectItemText.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/select/SelectLabel.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/SelectLabel.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/select/SelectScrollDownButton.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/SelectScrollDownButton.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/select/SelectScrollUpButton.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/SelectScrollUpButton.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/select/SelectSeparator.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/SelectSeparator.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/select/SelectTrigger.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/SelectTrigger.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/select/SelectValue.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/SelectValue.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/separator/Separator.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/separator/Separator.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/sheet/Sheet.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sheet/Sheet.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/sheet/SheetClose.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sheet/SheetClose.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/sheet/SheetContent.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sheet/SheetContent.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/sheet/SheetDescription.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sheet/SheetDescription.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/sheet/SheetOverlay.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sheet/SheetOverlay.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/sheet/SheetTitle.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sheet/SheetTitle.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/sheet/SheetTrigger.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sheet/SheetTrigger.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/sheet/index.ts",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sheet/index.ts"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/sidebar/Sidebar.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sidebar/Sidebar.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/sidebar/SidebarGroupAction.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sidebar/SidebarGroupAction.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/sidebar/SidebarGroupLabel.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sidebar/SidebarGroupLabel.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/sidebar/SidebarMenuAction.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sidebar/SidebarMenuAction.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/sidebar/SidebarMenuButton.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sidebar/SidebarMenuButton.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/sidebar/SidebarMenuButtonChild.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sidebar/SidebarMenuButtonChild.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/sidebar/SidebarMenuSubButton.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sidebar/SidebarMenuSubButton.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/sidebar/SidebarProvider.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sidebar/SidebarProvider.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/sidebar/index.ts",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sidebar/index.ts"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/sidebar/utils.ts",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sidebar/utils.ts"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/sonner/Sonner.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sonner/Sonner.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/tooltip/Tooltip.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/tooltip/Tooltip.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/tooltip/TooltipContent.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/tooltip/TooltipContent.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/tooltip/TooltipTrigger.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/tooltip/TooltipTrigger.vue"
+        },
+        {
+          "path": "php-vue/resources/js/components/ui/tooltip/index.ts",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/tooltip/index.ts"
+        },
+        {
+          "path": "php-vue/resources/js/layouts/settings/Layout.vue",
+          "type": "registry:file",
+          "target": "~/resources/js/layouts/settings/Layout.vue"
+        },
+        {
+          "path": "php-vue/resources/js/lib/flashToast.ts",
+          "type": "registry:file",
+          "target": "~/resources/js/lib/flashToast.ts"
+        },
+        {
+          "path": "php-vue/resources/js/lib/utils.ts",
+          "type": "registry:file",
+          "target": "~/resources/js/lib/utils.ts"
+        }
+      ]
+    },
+    {
+      "name": "php-svelte",
+      "type": "registry:item",
+      "title": "Laravel Svelte Starter Kit",
+      "description": "Builds the interface of the Laravel Svelte Starter Kit on UI SDK.",
+      "dependencies": [
+        "@ui-sdk/core@^0.1.0-beta.24",
+        "@ui-sdk/svelte@^0.1.0-beta.24",
+        "cn@^0.5.2"
+      ],
+      "devDependencies": [
+        "shadcn@^4.24.0"
+      ],
+      "files": [
+        {
+          "path": "php-svelte/resources/css/app.css",
+          "type": "registry:file",
+          "target": "~/resources/css/app.css"
+        },
+        {
+          "path": "php-svelte/resources/js/components/AppHeader.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/AppHeader.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/AppSidebar.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/AppSidebar.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/Breadcrumbs.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/Breadcrumbs.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/DeleteUser.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/DeleteUser.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/NavFooter.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/NavFooter.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/NavMain.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/NavMain.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/NavUser.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/NavUser.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/PasskeyItem.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/PasskeyItem.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/UserMenuContent.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/UserMenuContent.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/avatar/Avatar.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/avatar/Avatar.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/avatar/AvatarFallback.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/avatar/AvatarFallback.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/avatar/AvatarImage.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/avatar/AvatarImage.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/breadcrumb/BreadcrumbLink.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/breadcrumb/BreadcrumbLink.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/button/Button.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/button/Button.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/checkbox/Checkbox.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/checkbox/Checkbox.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/collapsible/Collapsible.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/collapsible/Collapsible.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/collapsible/CollapsibleContent.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/collapsible/CollapsibleContent.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/collapsible/CollapsibleTrigger.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/collapsible/CollapsibleTrigger.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/dialog/Dialog.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dialog/Dialog.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/dialog/DialogClose.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dialog/DialogClose.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/dialog/DialogContent.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dialog/DialogContent.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/dialog/DialogDescription.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dialog/DialogDescription.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/dialog/DialogFooter.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dialog/DialogFooter.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/dialog/DialogTitle.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dialog/DialogTitle.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/dialog/DialogTrigger.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dialog/DialogTrigger.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/dropdown-menu/DropdownMenu.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu/DropdownMenu.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/dropdown-menu/DropdownMenuContent.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu/DropdownMenuContent.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/dropdown-menu/DropdownMenuGroup.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu/DropdownMenuGroup.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/dropdown-menu/DropdownMenuItem.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu/DropdownMenuItem.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/dropdown-menu/DropdownMenuSeparator.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu/DropdownMenuSeparator.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/dropdown-menu/DropdownMenuTrigger.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu/DropdownMenuTrigger.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/input-otp/InputOTP.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/input-otp/InputOTP.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/input-otp/InputOTPGroup.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/input-otp/InputOTPGroup.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/input-otp/InputOTPSeparator.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/input-otp/InputOTPSeparator.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/input-otp/InputOTPSlot.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/input-otp/InputOTPSlot.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/input/Input.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/input/Input.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/label/Label.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/label/Label.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/navigation-menu/NavigationMenu.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/navigation-menu/NavigationMenu.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/navigation-menu/NavigationMenuItem.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/navigation-menu/NavigationMenuItem.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/navigation-menu/NavigationMenuLink.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/navigation-menu/NavigationMenuLink.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/navigation-menu/NavigationMenuList.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/navigation-menu/NavigationMenuList.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/select/Select.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/Select.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/select/SelectContent.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/SelectContent.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/select/SelectGroup.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/SelectGroup.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/select/SelectGroupHeading.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/SelectGroupHeading.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/select/SelectItem.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/SelectItem.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/select/SelectPortal.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/SelectPortal.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/select/SelectScrollDownButton.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/SelectScrollDownButton.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/select/SelectScrollUpButton.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/SelectScrollUpButton.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/select/SelectSeparator.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/SelectSeparator.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/select/SelectTrigger.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/SelectTrigger.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/select/SelectValue.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/SelectValue.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/select/index.ts",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select/index.ts"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/separator/Separator.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/separator/Separator.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/sheet/Sheet.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sheet/Sheet.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/sheet/SheetClose.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sheet/SheetClose.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/sheet/SheetContent.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sheet/SheetContent.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/sheet/SheetDescription.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sheet/SheetDescription.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/sheet/SheetFooter.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sheet/SheetFooter.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/sheet/SheetHeader.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sheet/SheetHeader.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/sheet/SheetTitle.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sheet/SheetTitle.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/sheet/SheetTrigger.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sheet/SheetTrigger.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/sheet/context.ts",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sheet/context.ts"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/sidebar/Sidebar.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sidebar/Sidebar.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/sidebar/SidebarMenuButton.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sidebar/SidebarMenuButton.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/sidebar/SidebarProvider.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sidebar/SidebarProvider.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/sidebar/context.ts",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sidebar/context.ts"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/sonner/Sonner.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sonner/Sonner.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/tooltip/TooltipContent.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/tooltip/TooltipContent.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/components/ui/tooltip/index.ts",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/tooltip/index.ts"
+        },
+        {
+          "path": "php-svelte/resources/js/layouts/settings/Layout.svelte",
+          "type": "registry:file",
+          "target": "~/resources/js/layouts/settings/Layout.svelte"
+        },
+        {
+          "path": "php-svelte/resources/js/lib/flash-toast.ts",
+          "type": "registry:file",
+          "target": "~/resources/js/lib/flash-toast.ts"
+        },
+        {
+          "path": "php-svelte/resources/js/lib/utils.ts",
+          "type": "registry:file",
+          "target": "~/resources/js/lib/utils.ts"
+        }
+      ]
+    },
+    {
+      "name": "rust-react",
+      "type": "registry:item",
+      "title": "Laravel Rust App",
+      "description": "Builds the interface of the Laravel Rust App on UI SDK.",
+      "dependencies": [
+        "@ui-sdk/core@^0.1.0-beta.24",
+        "@ui-sdk/react@^0.1.0-beta.24",
+        "class-variance-authority@^0.7.1",
+        "cn@^0.5.2",
+        "lucide-react@^0.475.0",
+        "tw-animate-css@^1.4.0"
+      ],
+      "devDependencies": [
+        "shadcn@^4.24.0"
+      ],
+      "files": [
+        {
+          "path": "rust-react/components.json",
+          "type": "registry:file",
+          "target": "~/components.json"
+        },
+        {
+          "path": "rust-react/resources/css/app.css",
+          "type": "registry:file",
+          "target": "~/resources/css/app.css"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/alert.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/alert.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/avatar.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/avatar.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/badge.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/badge.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/breadcrumb.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/breadcrumb.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/button.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/button.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/card.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/card.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/checkbox.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/checkbox.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/collapsible.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/collapsible.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/dialog.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dialog.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/dropdown-menu.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/icon.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/icon.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/input.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/input.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/label.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/label.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/navigation-menu.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/navigation-menu.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/placeholder-pattern.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/placeholder-pattern.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/select.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/separator.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/separator.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/sheet.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sheet.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/sidebar.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sidebar.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/skeleton.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/skeleton.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/sonner.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sonner.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/spinner.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/spinner.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/toggle-group.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/toggle-group.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/toggle.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/toggle.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/components/ui/tooltip.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/tooltip.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/hooks/use-flash-toast.ts",
+          "type": "registry:file",
+          "target": "~/resources/js/hooks/use-flash-toast.ts"
+        },
+        {
+          "path": "rust-react/resources/js/hooks/use-mobile.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/hooks/use-mobile.tsx"
+        },
+        {
+          "path": "rust-react/resources/js/lib/utils.ts",
+          "type": "registry:file",
+          "target": "~/resources/js/lib/utils.ts"
+        }
+      ]
+    },
+    {
+      "name": "go-react",
+      "type": "registry:item",
+      "title": "Laravel Go App",
+      "description": "Builds the interface of the Laravel Go App on UI SDK.",
+      "dependencies": [
+        "@ui-sdk/core@^0.1.0-beta.24",
+        "@ui-sdk/react@^0.1.0-beta.24",
+        "class-variance-authority@^0.7.1",
+        "cn@^0.5.2",
+        "lucide-react@^0.475.0",
+        "tw-animate-css@^1.4.0"
+      ],
+      "devDependencies": [
+        "shadcn@^4.24.0"
+      ],
+      "files": [
+        {
+          "path": "go-react/components.json",
+          "type": "registry:file",
+          "target": "~/components.json"
+        },
+        {
+          "path": "go-react/resources/css/app.css",
+          "type": "registry:file",
+          "target": "~/resources/css/app.css"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/alert.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/alert.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/avatar.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/avatar.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/badge.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/badge.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/breadcrumb.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/breadcrumb.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/button.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/button.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/card.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/card.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/checkbox.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/checkbox.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/collapsible.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/collapsible.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/dialog.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dialog.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/dropdown-menu.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/dropdown-menu.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/icon.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/icon.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/input.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/input.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/label.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/label.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/navigation-menu.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/navigation-menu.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/placeholder-pattern.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/placeholder-pattern.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/select.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/select.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/separator.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/separator.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/sheet.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sheet.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/sidebar.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sidebar.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/skeleton.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/skeleton.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/sonner.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/sonner.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/spinner.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/spinner.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/toggle-group.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/toggle-group.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/toggle.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/toggle.tsx"
+        },
+        {
+          "path": "go-react/resources/js/components/ui/tooltip.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/components/ui/tooltip.tsx"
+        },
+        {
+          "path": "go-react/resources/js/hooks/use-flash-toast.ts",
+          "type": "registry:file",
+          "target": "~/resources/js/hooks/use-flash-toast.ts"
+        },
+        {
+          "path": "go-react/resources/js/hooks/use-mobile.tsx",
+          "type": "registry:file",
+          "target": "~/resources/js/hooks/use-mobile.tsx"
+        },
+        {
+          "path": "go-react/resources/js/lib/utils.ts",
+          "type": "registry:file",
+          "target": "~/resources/js/lib/utils.ts"
+        }
+      ]
+    }
+  ]
+}
