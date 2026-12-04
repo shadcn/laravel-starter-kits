@@ -82,6 +82,10 @@ jobs:
             laravel new my-app ${{ matrix.flag }} < /dev/null
           fi
 
+      - if: matrix.backend == 'php'
+        name: Install pnpm
+        run: npm install -g pnpm
+
       - name: Serve the registry from this commit
         run: |
           npx --yes shadcn@latest build
