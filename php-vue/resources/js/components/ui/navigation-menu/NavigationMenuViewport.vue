@@ -16,7 +16,7 @@ const props = withDefaults(defineProps<{
     :side-offset="sideOffset"
     :class="
       cn(
-        'origin-(--transform-origin) bg-popover text-popover-foreground data-open:animate-in data-closed:animate-out data-closed:zoom-out-95 data-open:zoom-in-90 z-50 h-(--viewport-height) w-(--viewport-width) overflow-hidden rounded-md border shadow',
+        'origin-(--transform-origin) bg-popover text-popover-foreground data-open:animate-in data-closed:animate-out data-closed:fill-mode-forwards data-closed:zoom-out-95 data-open:zoom-in-90 z-50 h-(--viewport-height) w-(--viewport-width) overflow-hidden rounded-md border shadow',
         props.class,
       )
     "
