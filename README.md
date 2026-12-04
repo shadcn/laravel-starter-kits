@@ -1,12 +1,3 @@
-<p align="center">
-  <img src=".github/assets/laravel.svg" alt="Laravel" height="44" align="middle">
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/ui-sdk-dark.svg">
-    <img src=".github/assets/ui-sdk-light.svg" alt="UI SDK" height="30" align="middle">
-  </picture>
-</p>
-
 # Laravel Starter Kits + UI SDK
 
 Laravel's starter kits, with their component layer built on UI SDK.
